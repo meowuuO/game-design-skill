@@ -1,6 +1,16 @@
-# Game Design Skill · v1.1.0-rc.3
+# Game Design Skill · v1.1.0-rc.4
 
-在 Codex 中拆解玩法、比较方案、验证规则。无需游戏引擎或独立 API。
+把一个游戏想法写成能讨论、能配表、能验证的方案。可单独做竞品分析、功能设计、数值推演或试玩复盘。
+
+| 想解决的问题 | 看一份完整示例 |
+|---|---|
+| 从零开始，哪些玩法值得参考？ | [潮汐邮路 · 竞品、单局与首版范围](examples/立项/潮汐邮路.md) |
+| 漏签后如何提示、扣券和发奖？ | [签到 · 功能评审稿](examples/签到/策划案.md) |
+| 玩家重置就代表太难吗？ | [解谜 · 从事件到复测](examples/解谜试玩/复盘.md) |
+
+[立项模板](game-design/assets/立项模板.md) · [功能策划模板](game-design/assets/策划案模板.md) · [参考检索方法](game-design/references/discovery.md)
+
+无需游戏引擎或单独申请 API。找相似游戏用 Codex 的联网搜索，需要当前环境支持。离线时可提供资料，未核实项会单列。
 
 ## 安装到 Codex
 
@@ -26,6 +36,7 @@ npx skills add meowuuO/game-design-skill --skill game-design -a codex -g
 
 在 Codex 中输入 `$game-design` 加上需求。可附文件、项目路径或指定输出格式。
 
+- **立项**　`$game-design 从零设计一款受潮汐影响的短局送货游戏。联网找相似游戏，给出处、区别和一局示例，再定最小试玩范围。`
 - **分析**　`$game-design 根据附件中的试玩日志，分析玩家反复重置谜题的可能原因。`
 - **设计**　`$game-design 比较固定奖励和自选奖励，推荐一种并画出判定流程。`
 - **验证**　`$game-design 对比附件中的新旧配置，列出需要重测的用例和原因。`
