@@ -1,4 +1,4 @@
-# Game Design Skill
+# Game Design Skill v1
 
 ## 安装
 
